@@ -1,0 +1,9 @@
+{
+  "compilerVersion": "v0.8.34+commit.80d5c536",
+  "language": "Solidity",
+  "settings": {
+    "evmVersion": "paris",
+    "optimizer": { "enabled": true, "runs": 1 },
+    "metadata": { "bytecodeHash": "ipfs" }
+  }
+}
